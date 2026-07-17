@@ -182,7 +182,7 @@ body {
 
 .trending {
     display: grid;
-    gap: 20px;
+    gap: 15px;
     background-color: white;
     padding: 20px;
     border-radius: 10px;
@@ -215,4 +215,18 @@ body {
 
 .card-icons img {
     width: 24px;
+}
+
+.announcements-section {
+    display: grid;
+    gap: 10px;
+}
+
+.trending-section {
+    display: grid;
+    gap: 10px;
+}
+
+.trending-section h2 {
+    margin: 0;
 }
